@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Jonathan Ramos Nascimento" }],
+        "Category": "System Information",
+        "Description": "Claude Code usage limits for multiple accounts, side by side",
+        "Description[pt_BR]": "Consumo do Claude Code de várias contas lado a lado",
+        "Icon": "utilities-system-monitor",
+        "Id": "io.github.jonathanramosnascimento.claudemultiaccount",
+        "License": "MIT",
+        "Name": "Claude Multi Account",
+        "Version": "1.0.0",
+        "Website": "https://github.com/JonathanRamosNascimento/plasma-claude-multi-account"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
